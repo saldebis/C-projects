@@ -6,7 +6,7 @@ The project demonstrates how a 3D environment can be simulated inside a Windows 
 
 ## 🎥 Gameplay Demo
 
-[![Watch Gameplay Demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](YOUR_VIDEO_LINK)
+[![Watch Gameplay Demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/wWffylWs0QU?si=LfihJ9C0poA_crHm)
 
 *Click the thumbnail above to watch the gameplay demonstration.*
 
