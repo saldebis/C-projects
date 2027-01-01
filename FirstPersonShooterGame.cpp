@@ -3,10 +3,11 @@
 #include <utility>
 #include <algorithm>
 #include <chrono>
-using namespace std;
-
+#include <cmath>
 #include <stdio.h>
 #include <Windows.h>
+
+using namespace std;
 
 int nScreenWidth = 120;			// Console Screen Size X (columns)
 int nScreenHeight = 40;			// Console Screen Size Y (rows)
@@ -209,7 +210,7 @@ int main()
 
 		// Display Frame
 		screen[nScreenWidth * nScreenHeight - 1] = '\0';
-		WriteConsoleOutputCharacter(hConsole, screen, nScreenWidth * nScreenHeight, { 0,0 }, &dwBytesWritten);
+		WriteConsoleOutputCharacterW(hConsole, screen, nScreenWidth * nScreenHeight, { 0,0 }, &dwBytesWritten);
 	}
 
 	return 0;
